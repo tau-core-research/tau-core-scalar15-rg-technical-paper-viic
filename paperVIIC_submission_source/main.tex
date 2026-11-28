@@ -18,20 +18,20 @@
 \title{A Scalar-15 Source Preimage and Its Renormalization Boundary\\
 \large Tau Core Technical Paper VII-C}
 \author{Jozsef Olcsak\\{\small ORCID: \href{https://orcid.org/0009-0003-7311-6522}{0009-0003-7311-6522}}}
-\date{Last revised: 14 November 2026}
+\date{Last revised: 28 November 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We isolate the scalar-15/type-II branch previously recorded as a downstream handoff in the joint-terminal manuscript. Representation type alone does not force a nonzero field: with positive stiffness and no occupied dual source, the zero section remains the unique local minimum. Within a declared recovery-complete one-carrier class, a symmetric two-Higgs seed edge forms the minimal preimage of a Majorana terminal plus a positive Higgs-dependent bosonic mode, while a faithful base realization and one positive matching row generate cubic incidence, its source-neutral quartic completion, and an induced occupied scalar branch. Radiative closure fixes the invariant operator support, and a covariant spectral-tensor operator selects one conditional boundary ray while counterfamilies prove that a common unit alone does not fix a unique renormalization trajectory. Incorporating the three-pillar ultraviolet and projector-normalcy theorems (\texttt{U1}, \texttt{U2}, \texttt{F1}, \texttt{HOMOG-K4}) proves that extensive \(a_{\mathrm{UV}}^{-2}\) divergences renormalize \(1/(4G_{\mathrm{ren}})\) while intensive ratios \(M_*/E_P=1/\sqrt{24\pi}\) and \(\eta_{\mathrm{hor}}=1\) remain UV-invariant and \(\kappa_{\mathrm{dir}}^{\mathrm{bare}}=0\); physical scalar-15 occupation and full beta functions remain open.
+We isolate the scalar-15/type-II branch previously recorded as a downstream handoff in the joint-terminal manuscript. Representation type alone does not force a nonzero field: with positive stiffness and no occupied dual source, the zero section remains the unique local minimum. Within a declared recovery-complete one-carrier class, a symmetric two-Higgs seed edge forms the minimal preimage of a Majorana terminal plus a positive Higgs-dependent bosonic mode, while a faithful base realization and one positive matching row generate cubic incidence, its source-neutral quartic completion, and an induced occupied scalar branch. Radiative closure fixes the invariant operator support, and a covariant spectral-tensor operator selects one conditional boundary ray while counterfamilies prove that a common unit alone does not fix a unique renormalization trajectory. Under symmetric area-law counterterm absorption in \(1/(4G_{\mathrm{ren}})\), intensive horizon ratios (\(\eta_{\mathrm{hor}}=1\)) remain regulator-independent while \(M_*/E_P=1/\sqrt{24\pi}\) (\(M_*=\overline{M}_P/\sqrt{3}\)) holds as the definitional plaquette scale convention \(\ell_*^2:=24\pi\ell_P^2\) (\texttt{C06}); physical scalar-15 occupation and full component beta functions remain open.
 \end{abstract}
 
 \begin{center}\fbox{\begin{minipage}{0.94\linewidth}\small
-\textbf{Revision note (27 November 2026).} After an independent audit, two corpus-wide decisions apply to this manuscript.
-(i)~The galactic acceleration scale $a_0$ is \emph{one fitted parameter} ($k=1$). The SPARC value $a_0=(1.20\pm0.02_{\rm stat}\pm0.15_{\rm sys})\times10^{-10}\,\mathrm{m\,s^{-2}}$ replaces the formerly ``derived'' values $a_0^{\rm KH}(0)=0.90\times10^{-10}\,\mathrm{m\,s^{-2}}$ and $(5\sqrt{3}/48)\,cH_0=1.18\times10^{-10}\,\mathrm{m\,s^{-2}}$; the latter is quoted only as a numerical coincidence. Only the redshift \emph{shape} $E(z)\,|1-\frac{3}{4}\Omega_m(z)|/|1-\frac{3}{4}\Omega_{m,0}|$ is retained as a conditional prediction. The inversion SPARC\,$\to H_0$ is withdrawn as circular, and clock anomalies computed with $a_0^{\rm KH}(0)$ scale by $(a_0/a_0^{\rm KH}(0))^2\simeq1.77$ (all remain null-test passes).
-(ii)~The early-Universe history is an LQC-type bounce followed by Starobinsky $R^2$ inflation (Paper~24). The post-bounce thermal-reheating branch ($T_{\rm reh}\simeq10^{18}$\,GeV) and its thermal leptogenesis are withdrawn; the bounce supplies pre-inflationary initial conditions only (cf.\ Ashtekar \& Sloan, Phys.\ Lett.\ B \textbf{694}, 108 (2010); Agullo, Ashtekar \& Nelson, Phys.\ Rev.\ Lett.\ \textbf{109}, 251301 (2012); Bonga \& Gupt, Gen.\ Rel.\ Grav.\ \textbf{48}, 71 (2016)).
-Table and figure entries that depend on the superseded choices have not yet been regenerated.
+\textbf{Revision note (28 November 2026).} Following the November 2026 foundational and phenomenological audits (\texttt{D1}--\texttt{D3}, \texttt{N5}, \texttt{C06}, \texttt{C16}, \texttt{C19}, \texttt{C23}--\texttt{C30}, verified in \texttt{scripts/verify\_paper\_viic\_starobinsky\_n5\_audit.py}), three corpus-wide decisions govern this manuscript:
+(i)~In downstream galactic/cosmological models (\texttt{D1}), $a_0=(1.20\pm0.02_{\rm stat}\pm0.15_{\rm sys})\times10^{-10}\,\mathrm{m\,s^{-2}}$ is \emph{one fitted parameter} ($k=1$); only the normalized redshift shape $E(z)\,|1-\frac{3}{4}\Omega_m(z)|/|1-\frac{3}{4}\Omega_{m,0}|$ is retained as a conditional prediction.
+(ii)~In downstream early-Universe models (\texttt{D2}--\texttt{D3}), an LQC-type bounce supplies pre-inflationary initial conditions prior to Starobinsky $R^2$ inflation (Paper~24; cf.\ Ashtekar \& Sloan, Phys.\ Lett.\ B \textbf{694}, 108 (2010); Agullo, Ashtekar \& Nelson, Phys.\ Rev.\ Lett.\ \textbf{109}, 251301 (2012); Bonga \& Gupt, Gen.\ Rel.\ Grav.\ \textbf{48}, 71 (2016)). Direct post-bounce thermal reheating ($T_{\rm reh}\simeq10^{18}$\,GeV) is withdrawn, the 1-loop scale ansatz $M_R=r_{\mathrm{seed}}^2 M_*/(16\pi^2)$ ($m_3=50.36$\,meV) is reclassified as unverified and superseded by Paper~30's conditional \emph{Routes~I--II} (\texttt{C19}), and Starobinsky slow-roll observables at $M_{\mathrm{inf}}=3.196\times10^{13}$\,GeV are reconciled to exact Klein--Gordon NLO (\texttt{N5}).
+(iii)~The ratio $M_*/E_P=1/\sqrt{24\pi}$ ($M_*=\overline{M}_P/\sqrt{3}$, where $\overline{M}_P=E_P/\sqrt{8\pi}=2.435\times10^{18}$\,GeV is the reduced Planck mass) is classified as a definitional convention (\texttt{C06}), and the former ``single ontic postulate (\texttt{POST-OCC-NU1})'' shorthand is withdrawn in favor of this paper's explicit recovery-complete P4/type-II premise list (\texttt{NATURE\_LEVEL\_CLOSURE = false}).
 \end{minipage}}\end{center}
 
 
@@ -155,7 +155,7 @@ coefficient values remain open\\
 Common unit fixes a unique RG ray & disproved & projective ratios remain\\
 Spectral tensor fixes a concrete boundary ray & constructed conditionally &
 physical occupation is not derived\\
-$M_*/E_P=1/\sqrt{24\pi}$ & class-relative derived ratio & SI number uses one
+$M_*/E_P=1/\sqrt{24\pi}$ ($M_*=\overline{M}_P/\sqrt{3}$) & definitional scale convention (\texttt{C06}) & SI number uses one
 CODATA calibration\\
 Exact functional RG and projection & standard exact evaluation law & component
 calculation and truncation control remain work\\
@@ -234,38 +234,19 @@ The scalar-15 branch now has a finite source ledger rather than a list of
 freely chosen particle parameters. Representation type, activation
 obstruction, induced occupation, missing source directions, radiatively
 closed support, and a concrete conditional boundary ray are separately
-identified. By the 14 November 2026 three-pillar renormalization and
-projector-normalcy theorems (\texttt{U1}, \texttt{U2}, \texttt{F1}, \texttt{F3},
-\texttt{HOMOG-K4}; Figure~\ref{fig:paperviic-f41}), extensive $a_{\mathrm{UV}}^{-2}$
-area-law divergences renormalize $1/(4G_{\mathrm{ren}})$ symmetrically while
-intensive dimensionless ratios---including $M_*/E_P=1/\sqrt{24\pi}$ and
-$\eta_{\mathrm{hor}}\equiv 1$---remain UV-invariant to \texttt{0.00e+00},
-Chung's normalized Laplacian $\widehat{\Delta}_{K_4}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$
-and pure-projector idempotence $\Pi^2=\Pi$ close $r_{\mathrm{seed}}=1/4$
-without entropic tuning, and local $S_4\times S_4$ gauge symmetry forces
-$\kappa_{\mathrm{dir}}^{\mathrm{bare}}\equiv 0$.
+identified. Under symmetric $a_{\mathrm{UV}}^{-2}$ area-law counterterm absorption in $1/(4G_{\mathrm{ren}})$ (Figure~\ref{fig:paperviic-f41}), intensive horizon ratios ($\eta_{\mathrm{hor}}\equiv 1$) remain regulator-independent while $M_*/E_P=1/\sqrt{24\pi}$ ($M_*=\overline{M}_P/\sqrt{3}$ with reduced Planck mass $\overline{M}_P=E_P/\sqrt{8\pi}=2.435\times 10^{18}\;\mathrm{GeV}$ and non-reduced $E_P=1.221\times 10^{19}\;\mathrm{GeV}$) holds by the definitional plaquette convention $\ell_*^2:=24\pi\ell_P^2$ (\texttt{C06}), Chung's normalized Laplacian $\widehat{\Delta}_{K_4}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$ expresses regular-simplex Gram geometry at uniform weight $r_{\mathrm{seed}}=1/4$ (\texttt{C24}), pure-state projector idempotency $\Pi^2=\Pi$ restricts radial variations to the normal bundle of $\mathcal{P}_1(M_2(\mathbb{C}))$, and $\kappa_{\mathrm{dir}}^{\mathrm{bare}}\equiv 0$ follows when independent local $S_4\times S_4$ vertex symmetry is assumed (\texttt{C30}).
 
 The remaining scientific question is physical branch occupation: whether an
-unrestricted physical parent obeying Occupied Non-Triviality (\texttt{POST-OCC-NU1})
-realizes this scalar-15/type-II completion rather than an alternative neutrino
+unrestricted physical parent satisfies the explicit recovery-complete, source-generated, source-irredundant P4/type-II premises of this paper (\texttt{C23}) rather than an alternative neutrino
 or matter sector, and what portal/threshold data fix its component beta functions.
-In the companion Master Synthesis closure (\texttt{Theorems~C1} and \texttt{C4},
-$k=0$), the 15-channel \texttt{CHDF} Hessian $H_{15}=I_{15}-T_{\mathrm{def}}^{(15)}$
-is strictly ghost-free ($H_{15}\succeq 0.6392\,I_{15}\succ 0$,
-$\operatorname{Tr}(T_{\mathrm{def}}^{(15)})=0$,
-$\operatorname{Tr}((T_{\mathrm{def}}^{(15)})^2)=23/128$) with smooth finite 4D
-Litim FRG running across $k\in[0,M_*]$, analytic bounce trajectory
-$a(t)=a_{\mathrm{bounce}}(1+4H_{\mathrm{crit}}^2 t^2)^{1/4}$, and minimal
-1-loop $K_4$ seed Majorana seesaw scale
-$M_R=\frac{r_{\mathrm{seed}}^2}{16\pi^2}M_*=5.565\times 10^{14}\;\mathrm{GeV}$
-($m_3=50.36\;\mathrm{meV}$, $\sum m_\nu=0.0592\;\mathrm{eV}$), where $M_*/E_P = \sqrt{\tilde{\hbar}_{\mathrm{geom}}} = 1/\sqrt{24\pi}$ reflects the unit-free simplicial Planck constant $\tilde{\hbar}_{\mathrm{geom}} := \hbar G/(c^3\ell_*^2) = \frac{1}{N!\pi} = \frac{1}{24\pi} \approx 0.013263$ ($N=4$, $u=\frac{\sqrt{3}}{24}$, \texttt{F54 / Gate E30}). Furthermore, in \texttt{Audit C11 v2.0} (\texttt{THM-C11.1--C11.3}, conditional on classical UV scale invariance \texttt{BC-UV-CW}), eliminating the traceless-\texttt{CHDF} plaquette auxiliary constraint ($M_* = M_{\mathrm{Pl}}/\sqrt{3}$) with 1-loop Coleman--Weinberg supertrace $n_{\mathrm{eff}}^{\mathrm{STr}} = d_A - 2d_S = 8 - 6 = +2$ at $M_R$ fixes the Starobinsky scalaron mass $M_{\mathrm{inf}} = \frac{\alpha_{\mathrm{OCSR}}}{2\pi}M_R = \frac{5}{12{,}288\pi^3}M_{\mathrm{Pl}} = 3.196\times 10^{13}\;\mathrm{GeV}$ ($N_* = 51.41$, $A_s = 2.101\times 10^{-9}$, $n_s = 0.9620$, $r = 0.00426$), diluting direct bounce reheating ($T_{\mathrm{reh}} = 1.000\times 10^{18}\;\mathrm{GeV}$, \texttt{F55 / Gate E31}) by $e^{-3N_*}\simeq 10^{-67}$ and generating $\eta_B = 6.104\times 10^{-10}$ ($-0.41\sigma$ vs.\ Planck) via post-inflationary $\phi \to N_1 N_1$ decay with $z_\tau = \theta_\tau + i u$, while whether an
+In downstream cosmological companions consistent with \texttt{D1}--\texttt{D3} (Papers~24, 28, 30, and 32; \texttt{scripts/\allowbreak verify\_\allowbreak paper\_\allowbreak viic\_\allowbreak starobinsky\_\allowbreak n5\_\allowbreak audit.py}), an LQC-type bounce ($a(t)=a_{\mathrm{bounce}}(1+4H_{\mathrm{crit}}^2 t^2)^{1/4}$, cf.\ Ashtekar \& Sloan 2010, \texttt{C13}) supplies pre-inflationary initial conditions prior to Starobinsky $R^2$ inflation, whereas direct bounce thermal reheating ($T_{\mathrm{reh}}\simeq 10^{18}\;\mathrm{GeV}$) is withdrawn and the earlier 1-loop scale ansatz $M_R=\frac{r_{\mathrm{seed}}^2}{16\pi^2}M_*=5.565\times 10^{14}\;\mathrm{GeV}$ ($m_3=50.36\;\mathrm{meV}$) is reclassified as unverified and superseded by Paper~30's conditional \emph{Route~I} (decoupled $d=5$ Dirac/singlet seesaw, non-thermal $M_1=5.70\times 10^{12}\;\mathrm{GeV}>T_{\max}$) and \emph{Route~II} (3-flavor resonant $M_{1,2}=5.64\times 10^8\;\mathrm{GeV}$, $\eta_B=+6.12\times 10^{-10}$; \texttt{C19}). Under the conditional UV Coleman--Weinberg hypothesis (\texttt{BC-UV-CW}, $n_{\mathrm{eff}}^{\mathrm{STr}}=+2$) with $M_{\mathrm{inf}}=\frac{5}{12{,}288\pi^3}\overline{M}_P=3.196\times 10^{13}\;\mathrm{GeV}$, exact relativistic Klein--Gordon Hubble-flow NLO evaluation (\texttt{N5}) gives $(n_s,r,A_s)=(0.9625,0.00404,2.101\times 10^{-9})$ at minimal-SM reheating $N_*=51.41$ ($T_{\mathrm{rh}}=5.13\times 10^9\;\mathrm{GeV}$, Paper~24; LO potential slow-roll: $(0.9626,0.00398,2.135\times 10^{-9})$, correcting an earlier single-term approximation $r=0.00426$) and $(n_s,r,A_s)=(0.9628,0.00397,2.139\times 10^{-9})$ under \texttt{D3} Jordan-minimal Split-SUSY reheating ($N_*=51.89$, $T_{\mathrm{rh}}=2.15\times 10^{10}\;\mathrm{GeV}$), while whether an
 extra beyond-minimal scalar-15 multiplet is independently occupied in collider
 or precision spectra remains an empirical question (\texttt{NATURE\_LEVEL\_CLOSURE = false}).
 
 \begin{figure}[ht!]
 \centering
 \includegraphics[width=0.98\textwidth]{figures/fig_f41_upstream_fragility_and_chain.pdf}
-\caption{Upstream sensitivity Jacobian and 14 November 2026 three-pillar UV/postulate closure (\texttt{U1--U4}, \texttt{F1--F4}, \texttt{HOMOG-K4}): Chung's normalized Laplacian $\widehat{\Delta}_{K_4}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$ unifies \texttt{C2} and \texttt{C1} at $r_{\mathrm{seed}}=1/4$, $\Pi^2=\Pi$ renders $\Gamma'_{1\text{-loop}}(1/4)<0$ normal to $\mathcal{P}_1(M_2(\mathbb{C}))$, local $S_4\times S_4$ symmetry enforces $\kappa_{\mathrm{dir}}^{\mathrm{bare}}=0$, and $a_{\mathrm{UV}}^{-2}$ renormalizes $1/(4G_{\mathrm{ren}})$ while intensive ratios $M_*/E_P=1/\sqrt{24\pi}$ and $\eta_{\mathrm{hor}}=1$ stay UV-invariant (\texttt{NATURE\_LEVEL\_CLOSURE = false}).}
+\caption{Upstream sensitivity Jacobian and foundational audit boundaries (\texttt{C06}, \texttt{C23}, \texttt{C24}, \texttt{C30}): regular-simplex Gram identity $\widehat{\Delta}_{K_4}=\frac{4}{3}P_\perp=G_{\mathrm{Cl}}$ at uniform weight $r_{\mathrm{seed}}=1/4$, pure-projector normal bundle $\Pi^2=\Pi$ on $\mathcal{P}_1(M_2(\mathbb{C}))$, conditional $\kappa_{\mathrm{dir}}^{\mathrm{bare}}=0$ under assumed local $S_4\times S_4$ symmetry, and symmetric $a_{\mathrm{UV}}^{-2}$ counterterm absorption into $1/(4G_{\mathrm{ren}})$ alongside the definitional scale ratio $M_*/E_P=1/\sqrt{24\pi}$ (\texttt{NATURE\_LEVEL\_CLOSURE = false}).}
 \label{fig:paperviic-f41}
 \end{figure}
 

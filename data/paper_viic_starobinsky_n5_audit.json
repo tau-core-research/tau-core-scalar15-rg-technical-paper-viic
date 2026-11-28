@@ -1,0 +1,82 @@
+{
+  "suite": "Paper_VIIC_Starobinsky_N5_and_Planck_Notation_Audit",
+  "NATURE_LEVEL_CLOSURE": false,
+  "planck_mass_dictionary": {
+    "E_P_non_reduced_GeV": 1.22089e+19,
+    "M_Pl_reduced_GeV": 2.435323203596526e+18,
+    "M_star_GeV": 1.406034507160196e+18,
+    "M_inf_GeV": 31959191958318.3,
+    "M_inf_over_M_Pl_reduced": 1.3123182956217241e-05
+  },
+  "gate1_benchmark_N55": {
+    "N_star": 55.0,
+    "potential_slow_roll_LO": {
+      "n_s": 0.964977,
+      "r": 0.003498,
+      "A_s": 2.4313052963710947e-09
+    },
+    "exact_KG_Hubble_flow_NLO": {
+      "eps1": 0.00022768896386096254,
+      "eps2": 0.035099790719265195,
+      "eps3": 0.017675797246740135,
+      "n_s_NLO": 0.964885,
+      "r_NLO": 0.00355,
+      "A_s_NLO": 2.3928045982256542e-09
+    },
+    "naive_12_over_N2_r": 0.003967
+  },
+  "audit_N5_reconciled_table": {
+    "paper24_minimal_SM_reheating_N51p4125": {
+      "N_star": 51.4125,
+      "potential_slow_roll_LO": {
+        "n_s": 0.962598,
+        "r": 0.003977,
+        "A_s": 2.1353070878672655e-09
+      },
+      "exact_KG_Hubble_flow_NLO": {
+        "eps1": 0.0002593222090661369,
+        "eps2": 0.0374768162539326,
+        "eps3": 0.01888175442059427,
+        "n_s_NLO": 0.962506,
+        "r_NLO": 0.004036,
+        "A_s_NLO": 2.1007723057394567e-09
+      },
+      "naive_12_over_N2_r": 0.00454
+    },
+    "D3_SplitSUSY_Jordan_minimal_N51p890": {
+      "N_star": 51.89,
+      "potential_slow_roll_LO": {
+        "n_s": 0.962933,
+        "r": 0.003907,
+        "A_s": 2.1736104950948223e-09
+      },
+      "exact_KG_Hubble_flow_NLO": {
+        "eps1": 0.00025474329391266936,
+        "eps2": 0.037141954274496805,
+        "eps3": 0.018711794025983317,
+        "n_s_NLO": 0.962841,
+        "r_NLO": 0.003965,
+        "A_s_NLO": 2.13855424717219e-09
+      },
+      "naive_12_over_N2_r": 0.004457
+    },
+    "D3_no_scale_SUGRA_N50p244": {
+      "N_star": 50.244,
+      "potential_slow_roll_LO": {
+        "n_s": 0.961751,
+        "r": 0.004154,
+        "A_s": 2.0429918468982923e-09
+      },
+      "exact_KG_Hubble_flow_NLO": {
+        "eps1": 0.00027106356392522937,
+        "eps2": 0.03832240623936884,
+        "eps3": 0.01931100945651582,
+        "n_s_NLO": 0.961659,
+        "r_NLO": 0.004216,
+        "A_s_NLO": 2.0097246192675298e-09
+      },
+      "naive_12_over_N2_r": 0.004753
+    },
+    "audit_diagnosis": "At N_* = 51.4125 and M_inf = 3.1959e13 GeV, exact potential slow-roll gives (n_s, r, A_s) = (0.9626, 0.00398, 2.135e-9), while exact Klein-Gordon Hubble-flow NLO (matching Paper 32's Stewart-Lyth benchmark) gives (n_s, r, A_s) = (0.9625, 0.00404, 2.101e-9). The older r = 0.00426 quoted in Paper VII-C came from an approximate single-term analytical formula (~7% higher than exact potential slow-roll 0.00398 / NLO 0.00404)."
+  }
+}
